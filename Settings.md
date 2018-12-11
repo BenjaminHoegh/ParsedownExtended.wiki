@@ -3,12 +3,12 @@ Welcome to the ParsedownExtreme wiki!
 
 Feature | setting | default
 ------- | ------- | -------
-KaTeX  | enableKatex() | false
-Mermaid  | enableMermaid() | false
+KaTeX  | katex() | false
+Mermaid  | mermaid() | false
 typography  | typography() | false
 super & subscript  | superscript() | false
-mark  | setMarkMode() | true
-insert  | setInsertMode() | true
+mark  | mark() | true
+insert  | insert() | true
 
 ---
 
